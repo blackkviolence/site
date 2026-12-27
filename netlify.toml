@@ -1,0 +1,5 @@
+[build]
+  # Install the exact versions from package-lock.json first, so the build also
+  # works in environments that skip Netlify's own dependency install step.
+  command = "npm ci && npm run build"
+  publish = "dist"
